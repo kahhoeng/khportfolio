@@ -81,7 +81,7 @@ d3 採 ISC 授權，© Mike Bostock。
 <!-- RESOURCES:START -->
 ## 資源清單
 
-> 自動產生，請勿手動修改。更新時間：2026-11-26
+> 自動產生，請勿手動修改。更新時間：2026-12-07
 
 **總計 21.8 MB**，共 169 個檔案，約佔 GitHub Pages 建議上限（1 GB）的 2.1%。
 
@@ -93,7 +93,7 @@ d3 採 ISC 授權，© Mike Bostock。
 | 課程作品圖（assets/img/work） | 41 | 4.0 MB |
 | 其他 | 4 | 2.5 MB |
 | 頁面（HTML） | 11 | 161.4 KB |
-| 資料（assets/data、i18n） | 4 | 98.6 KB |
+| 資料（assets/data、i18n） | 4 | 98.8 KB |
 | 程式（assets/js、vendor） | 8 | 82.9 KB |
 | 樣式（assets/css） | 2 | 40.0 KB |
 | 其他圖片（logo、點陣、大頭照） | 6 | 38.1 KB |
@@ -201,7 +201,7 @@ d3 採 ISC 授權，© Mike Bostock。
 | `assets/img/case/web_wf.jpg` | 77.7 KB |
 | `assets/img/case/vm_rising3.jpg` | 77.1 KB |
 | `assets/img/work/cab_back3d.jpg` | 77.0 KB |
-| `assets/data/cases.json` | 76.0 KB |
+| `assets/data/cases.json` | 76.1 KB |
 | `assets/img/case/dsg_plan.jpg` | 75.7 KB |
 | `assets/img/case/vm_rising4.jpg` | 73.5 KB |
 | `assets/img/case/sky_compare.jpg` | 72.9 KB |
@@ -246,7 +246,7 @@ d3 採 ISC 授權，© Mike Bostock。
 | `assets/img/work/studio_f_bed_dwg.png` | 18.0 KB |
 | `assets/img/work/bed_lightpos.png` | 17.1 KB |
 | `assets/img/work/bed_ceiling.png` | 16.7 KB |
-| `assets/data/works.json` | 15.8 KB |
+| `assets/data/works.json` | 15.9 KB |
 | `assets/fonts/GenWanMin2TW-M-latin.woff2` | 12.9 KB |
 | `projects/studio.html` | 12.8 KB |
 | `assets/fonts/GenWanMin2TW-R-latin.woff2` | 12.8 KB |
