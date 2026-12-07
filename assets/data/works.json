@@ -325,19 +325,19 @@
       "cat": "marketing",
       "year": "2026",
       "title": {
-        "zh": "DFI｜新品上市素材與繁中在地化",
-        "en": "DFI — Launch Assets & Localization"
+        "zh": "DFI｜新品上市素材與 CRA 專頁繁中版版面設計",
+        "en": "DFI — Launch Assets & CRA Page Layout"
       },
       "summary": {
-        "zh": "工業電腦新品的英文技術文章初稿與 LinkedIn 貼文素材，以及歐盟 CRA 合規專頁的繁中在地化與上架。",
-        "en": "First-draft English technical articles and LinkedIn launch assets for new industrial PCs, plus Traditional Chinese localization of the EU CRA compliance page."
+        "zh": "工業電腦新品的英文技術文章初稿與 LinkedIn 貼文素材，以及歐盟 CRA 合規專頁繁中版的版面設計與排版。",
+        "en": "First-draft English technical articles and LinkedIn launch assets for new industrial PCs, plus layout design of the Traditional Chinese EU CRA compliance page."
       },
-      "tools": "新品素材 · 繁中在地化",
+      "tools": "新品素材 · 專頁版面設計",
       "thumb": "assets/img/case/dfi_blog1.jpg",
       "cover": true,
       "href": "projects/case.html?id=dfi-marketing",
       "home": false,
-      "tools_en": "Launch Assets · zh-TW Localization"
+      "tools_en": "Launch Assets · Page Layout"
     },
     {
       "id": "med-dm",
