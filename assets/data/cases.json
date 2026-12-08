@@ -316,7 +316,7 @@
         ],
         [
           "分工",
-          "拍攝 · 剪輯 · 調色 · 腳本"
+          "拍攝 · 剪輯 · 調色 · 腳本 · 後製特效"
         ],
         [
           "工具",
@@ -417,6 +417,20 @@
               ""
             ]
           ]
+        },
+        {
+          "title": "遊戲化解說影片",
+          "text": "嘗試用「闖關遊戲」的方式說明 Mobile360 堆高機安全系統的功能，讓功能展示更有趣、好記。原始素材由大陸分公司提供，我負責剪輯與後製特效，把素材整理成節奏緊湊的闖關式影片。",
+          "layout": "one",
+          "photo": true,
+          "videos": [
+            [
+              "nQUdJKcmpvA",
+              "Mobile360｜堆高機極限闖關",
+              ""
+            ]
+          ],
+          "images": []
         }
       ],
       "en_content": {
@@ -428,7 +442,7 @@
           ],
           [
             "My part",
-            "Shoot · Edit · Color · Script"
+            "Shoot · Edit · Color · Script · Post effects"
           ],
           [
             "Tools",
@@ -472,6 +486,13 @@
               "Tutorial 08",
               "Tutorial 09",
               "Tutorial 10"
+            ]
+          },
+          {
+            "title": "Gamified Explainer",
+            "text": "An experiment in explaining the Mobile360 forklift safety system's features as a level-by-level game, to make the demo more engaging and memorable. The source footage came from our China branch; I handled the editing and post-production effects.",
+            "vcaps": [
+              "Mobile360 | Forklift challenge game"
             ]
           }
         ]
