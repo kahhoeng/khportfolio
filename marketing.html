@@ -132,6 +132,10 @@
     .mk-reel figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding: 14px 18px; background: #151617; color: #fff; font-size: var(--fs-sm); }
     .mk-reel figcaption b { font-weight: 500; }
     .mk-reel figcaption a { margin-left: auto; color: #fff; }
+    .mk-reel figcaption [data-i18n="mk.reelLen"] { margin-left: auto; font-family: var(--f-mono); font-size: 11px; color: #9a9d9f; }
+    .mk-reel video.video__frame { cursor: auto; object-fit: contain; }
+    .video__play--corner { top: 72%; width: 56px; height: 56px; margin: -28px 0 0 -28px; }
+    .video__play--corner::after { left: 22px; top: 17px; border-left-width: 16px; border-top-width: 11px; border-bottom-width: 11px; }
     .mk-reel__tag { font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.12em; color: var(--c-accent); }
     .mk-thumbs { list-style: none; margin: 14px 0 0 clamp(16px, 3vw, 40px); padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
     .mk-thumbs a { display: block; text-decoration: none; color: var(--c-ink-2); font-size: var(--fs-xs); }
@@ -187,16 +191,16 @@
           <span class="mk-sq" aria-hidden="true"></span>
           <img class="mk-dots" src="assets/img/dots/matrix_dot_2.svg" alt="" aria-hidden="true">
           <figure class="mk-reel">
-            <button class="video" type="button" data-yt="voqmLknc1No" aria-label="播放影片：IKEA 台中店智慧叫號系統｜PM 觀點">
-              <img src="assets/img/case/ikea_cover.jpg" alt="" decoding="async">
-              <span class="video__play" aria-hidden="true"></span>
+            <button class="video" type="button" data-mp4="assets/video/kh_showreel_2026.mp4" aria-label="播放影片：作品精華 Showreel 2026">
+              <img src="assets/img/case/showreel_cover.jpg" alt="" decoding="async">
+              <span class="video__play video__play--corner" aria-hidden="true"></span>
             </button>
-            <figcaption><span class="mk-reel__tag">FEATURED</span><b data-i18n="mk.feat">IKEA 台中店智慧叫號系統｜客戶案例影片</b><a href="projects/case.html?id=ikea" data-i18n="mk.view">看專案 →</a></figcaption>
+            <figcaption><span class="mk-reel__tag">SHOWREEL</span><b data-i18n="mk.feat">作品精華 2026｜動態設計・拍攝・剪輯</b><span data-i18n="mk.reelLen">67 秒</span></figcaption>
           </figure>
           <ul class="mk-thumbs" aria-label="更多影片與行銷作品">
             <li><a href="projects/case.html?id=mobile360"><img src="assets/img/case/m360v_2.jpg" alt="" loading="lazy"><span data-i18n="mk.t1">Mobile360 安裝教學</span></a></li>
             <li><a href="projects/case.html?id=smarthome"><img src="assets/img/case/sh_banner.jpg" alt="" loading="lazy"><span data-i18n="mk.t2">Smart Home 情境影片</span></a></li>
-            <li><a href="projects/case.html?id=via-marketing"><img src="assets/img/case/vm_hero.jpg" alt="" loading="lazy"><span data-i18n="mk.t3">Mobile360 行銷素材</span></a></li>
+            <li><a href="projects/case.html?id=ikea"><img src="assets/img/case/ikea_cover.jpg" alt="" loading="lazy"><span data-i18n="mk.t3">IKEA 台中店客戶案例影片</span></a></li>
           </ul>
         </div>
       </div>
@@ -328,8 +332,17 @@
 
   <script>try { localStorage.setItem("kh-track", "marketing"); } catch (e) {}</script>
   <script>
-    // 點封面才換成 YouTube 播放器（不拖慢首頁）
+    // 點封面才換成播放器（不拖慢首頁）：data-mp4 用網站內的影片檔，data-yt 用 YouTube
     document.addEventListener('click', function (e) {
+      var m = e.target.closest('[data-mp4]');
+      if (m) {
+        var vid = document.createElement('video');
+        vid.src = m.dataset.mp4; vid.controls = true; vid.autoplay = true; vid.playsInline = true;
+        vid.setAttribute('aria-label', m.getAttribute('aria-label'));
+        vid.className = 'video__frame';
+        m.replaceWith(vid); vid.play().catch(function () {});
+        return;
+      }
       var v = e.target.closest('[data-yt]'); if (!v) return;
       var f = document.createElement('iframe');
       f.src = 'https://www.youtube-nocookie.com/embed/' + v.dataset.yt + '?autoplay=1&rel=0';
