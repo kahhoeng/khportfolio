@@ -83,16 +83,16 @@ d3 採 ISC 授權，© Mike Bostock。
 
 > 自動產生，請勿手動修改。更新時間：2026-12-08
 
-**總計 21.8 MB**，共 169 個檔案，約佔 GitHub Pages 建議上限（1 GB）的 2.1%。
+**總計 38.3 MB**，共 171 個檔案，約佔 GitHub Pages 建議上限（1 GB）的 3.7%。
 
 ### 分類小計
 
 | 分類 | 檔案數 | 大小 |
 |---|---:|---:|
-| 作品圖（assets/img/case） | 90 | 14.9 MB |
+| 其他 | 5 | 18.9 MB |
+| 作品圖（assets/img/case） | 91 | 15.0 MB |
 | 課程作品圖（assets/img/work） | 41 | 4.0 MB |
-| 其他 | 4 | 2.5 MB |
-| 頁面（HTML） | 11 | 161.4 KB |
+| 頁面（HTML） | 11 | 162.3 KB |
 | 資料（assets/data、i18n） | 4 | 100.0 KB |
 | 程式（assets/js、vendor） | 8 | 82.9 KB |
 | 樣式（assets/css） | 2 | 40.0 KB |
@@ -105,6 +105,7 @@ d3 採 ISC 授權，© Mike Bostock。
 
 | 檔案 | 大小 |
 |---|---:|
+| `assets/video/kh_showreel_2026.mp4` | 16.4 MB |
 | `pdf/2026-11_interior_banqiao-studio.pdf` | 2.5 MB |
 | `assets/img/case/dsg_site2.jpg` | 441.6 KB |
 | `assets/img/case/dsg_site4.jpg` | 392.2 KB |
@@ -229,6 +230,7 @@ d3 採 ISC 授權，© Mike Bostock。
 | `assets/vendor/d3-lite.min.js` | 44.5 KB |
 | `assets/img/work/bed_elevA.png` | 41.4 KB |
 | `assets/img/work/studio_01_survey.png` | 40.3 KB |
+| `assets/img/case/showreel_cover.jpg` | 40.0 KB |
 | `assets/img/case/rma_flow_v2.jpg` | 38.3 KB |
 | `assets/css/main.css` | 37.5 KB |
 | `assets/img/work/bed_elevB.png` | 35.8 KB |
@@ -236,7 +238,7 @@ d3 採 ISC 授權，© Mike Bostock。
 | `assets/img/work/bath_elev.png` | 31.3 KB |
 | `assets/img/work/bed_layout.png` | 27.7 KB |
 | `assets/img/work/bed_survey.png` | 27.0 KB |
-| `marketing.html` | 24.3 KB |
+| `marketing.html` | 25.1 KB |
 | `assets/img/work/studio_06_ceiling.png` | 23.9 KB |
 | `interior.html` | 22.6 KB |
 | `projects/case.html` | 22.5 KB |
