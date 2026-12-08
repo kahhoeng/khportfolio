@@ -597,7 +597,7 @@
       "chapters": [
         {
           "title": "成果",
-          "text": "一套完整的 Master Guide，加上依功能拆分的模組化短片（保全系統、社區物業、監看、訊息通知、系統設定、通話功能），安裝時可以隨選即看。",
+          "text": "一套完整的 Master Guide，加上依功能拆分的模組化短片（保全系統、社區物業、監看、訊息通知、系統設定、通話功能），安裝時可以隨選即看。完整影片屬公司內部教學資料，未公開，面試時可現場展示。",
           "layout": "one",
           "photo": true,
           "images": [
@@ -634,7 +634,7 @@
         "chapters": [
           {
             "title": "Results",
-            "text": "A complete Master Guide plus modular short videos by feature (security, community property, monitoring, notifications, system settings, calling) that installers can pull up on demand.",
+            "text": "A complete Master Guide plus modular short videos by feature (security, community property, monitoring, notifications, system settings, calling) that installers can pull up on demand. The full videos are internal training material and not public; I am happy to walk through them in an interview.",
             "caps": [
               "Installation scenario overview"
             ]
