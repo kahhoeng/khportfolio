@@ -93,7 +93,7 @@ d3 採 ISC 授權，© Mike Bostock。
 | 課程作品圖（assets/img/work） | 41 | 4.0 MB |
 | 其他 | 4 | 2.5 MB |
 | 頁面（HTML） | 11 | 161.4 KB |
-| 資料（assets/data、i18n） | 4 | 99.0 KB |
+| 資料（assets/data、i18n） | 4 | 100.0 KB |
 | 程式（assets/js、vendor） | 8 | 82.9 KB |
 | 樣式（assets/css） | 2 | 40.0 KB |
 | 其他圖片（logo、點陣、大頭照） | 6 | 38.1 KB |
@@ -199,9 +199,9 @@ d3 採 ISC 授權，© Mike Bostock。
 | `assets/img/case/dfi_li1.jpg` | 81.8 KB |
 | `assets/img/case/dsg_pick.jpg` | 78.7 KB |
 | `assets/img/case/web_wf.jpg` | 77.7 KB |
+| `assets/data/cases.json` | 77.3 KB |
 | `assets/img/case/vm_rising3.jpg` | 77.1 KB |
 | `assets/img/work/cab_back3d.jpg` | 77.0 KB |
-| `assets/data/cases.json` | 76.3 KB |
 | `assets/img/case/dsg_plan.jpg` | 75.7 KB |
 | `assets/img/case/vm_rising4.jpg` | 73.5 KB |
 | `assets/img/case/sky_compare.jpg` | 72.9 KB |
