@@ -81,7 +81,7 @@ d3 採 ISC 授權，© Mike Bostock。
 <!-- RESOURCES:START -->
 ## 資源清單
 
-> 自動產生，請勿手動修改。更新時間：2026-12-08
+> 自動產生，請勿手動修改。更新時間：2026-12-09
 
 **總計 38.3 MB**，共 171 個檔案，約佔 GitHub Pages 建議上限（1 GB）的 3.7%。
 
@@ -228,9 +228,9 @@ d3 採 ISC 授權，© Mike Bostock。
 | `assets/img/work/studio_07_plumbing.png` | 46.8 KB |
 | `assets/img/work/bath_plan.png` | 44.6 KB |
 | `assets/vendor/d3-lite.min.js` | 44.5 KB |
+| `assets/img/case/showreel_cover.jpg` | 43.6 KB |
 | `assets/img/work/bed_elevA.png` | 41.4 KB |
 | `assets/img/work/studio_01_survey.png` | 40.3 KB |
-| `assets/img/case/showreel_cover.jpg` | 40.0 KB |
 | `assets/img/case/rma_flow_v2.jpg` | 38.3 KB |
 | `assets/css/main.css` | 37.5 KB |
 | `assets/img/work/bed_elevB.png` | 35.8 KB |
